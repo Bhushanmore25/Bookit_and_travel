@@ -2,6 +2,13 @@
 
 A fullstack web application for booking travel experiences with slot management. Built with React, TypeScript, Node.js, Express, and MongoDB.
 
+## 🌐 Live Demo
+
+**🔗 [Visit Live Website](https://bookit-frontend-orpin.vercel.app/)**
+
+- **Frontend**: https://bookit-frontend-orpin.vercel.app/
+- **Backend API**: https://bookit-backend-pdai.onrender.com/api
+
 ## 🚀 Features
 
 - **Browse Experiences**: View a grid of available travel experiences with images, prices, and locations
@@ -225,16 +232,21 @@ Books project/
 
 ## 🚢 Deployment
 
-### Backend (Render/Railway)
-1. Push code to GitHub
-2. Connect repository to Render/Railway
-3. Set environment variables
-4. Deploy
+This application is deployed and live at:
+- **Frontend (Vercel)**: https://bookit-frontend-orpin.vercel.app/
+- **Backend (Render)**: https://bookit-backend-pdai.onrender.com/api
 
-### Frontend (Vercel/Netlify)
-1. Build the project: `npm run build`
-2. Deploy the `dist` folder
-3. Set environment variables
+### Backend Deployment (Render)
+1. Push code to GitHub
+2. Connect repository to Render
+3. Set environment variables (`PORT`, `MONGODB_URI`)
+4. Deploy automatically on git push
+
+### Frontend Deployment (Vercel)
+1. Connect GitHub repository to Vercel
+2. Set root directory to `frontend`
+3. Add environment variable: `VITE_API_BASE_URL`
+4. Deploy automatically on git push
 
 ## 🐛 Troubleshooting
 

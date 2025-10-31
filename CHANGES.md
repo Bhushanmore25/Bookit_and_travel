@@ -159,9 +159,39 @@ This document summarizes all the changes made to fix bugs, remove comments, and 
 - [x] Responsive design works on mobile
 - [x] All navigation flows work correctly
 
-## 🚀 Ready for Deployment
+## 🎯 Additional Features Added
 
-The application is now ready for deployment with:
+### Time Slot Selection (DetailsPage)
+**Changes**:
+- Added "Choose time" section with 4 time slots
+- Availability indicators (e.g., "4 left", "2 left", "Sold out")
+- Color-coded availability (red for low stock, gray for sold out)
+- Disabled state for sold-out time slots
+- Selected time highlighted in yellow
+- IST timezone note added
+
+### About Section (DetailsPage)
+**Changes**:
+- Added "About" section with gray background
+- Displays experience details and requirements
+- Clean, minimal design matching Figma
+
+## 🚀 Deployment Status
+
+### ✅ Successfully Deployed
+
+**Live Application**:
+- **Frontend (Vercel)**: https://bookit-frontend-orpin.vercel.app/
+- **Backend (Render)**: https://bookit-backend-pdai.onrender.com/api
+- **Database**: MongoDB Atlas (Cloud)
+
+**Deployment Configuration**:
+- Automatic deployment on git push
+- CORS configured for production
+- Environment variables properly set
+- SSL/HTTPS enabled on both platforms
+
+The application is now live and fully functional with:
 - Clean, comment-free code
 - Fixed critical bugs
 - UI matching Figma specifications
@@ -169,12 +199,5 @@ The application is now ready for deployment with:
 - Proper error handling
 - Responsive design
 - Working end-to-end booking flow
-
-## 📝 Next Steps
-
-1. Test the complete booking flow
-2. Add sample data to MongoDB
-3. Deploy backend to Render/Railway
-4. Deploy frontend to Vercel/Netlify
-5. Update environment variables for production
-6. Test deployed application
+- Time slot selection with availability tracking
+- Production-ready deployment
